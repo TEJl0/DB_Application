@@ -1,6 +1,6 @@
 # `curricula` — Учебные планы
 
-**Студент:** Суремкин Тимофей ([@Pomedorchik](https://github.com/Pomedorchik))
+**Студент:** Сабуров Владислав ([@Qwertyuiopzxczxc](https://github.com/Qwertyuiopzxczxc))
 **Issue:** ищите в Issues по метке `sprint-1`· **Схема:** [Схема-сущностей](../../../../wiki/Схема-сущностей)
 
 ## Задача
@@ -21,6 +21,6 @@
 | N:1 | `subjects` | `subject_id` |
 
 ## Сдача
-1. Коммит `feat: add curricula table` в ветку `student/Pomedorchik`.
+1. Коммит `feat: add curricula table` в ветку `student/Qwertyuiopzxczxc`.
 2. PR в `main` с `Closes #<номер_issue>`.
 3. Галочки в Issue + карточка в Projects → `In Review`.

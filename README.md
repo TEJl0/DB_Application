@@ -1,7 +1,7 @@
 # Цифровая Академия — База данных (Спринт 1: Таблицы)
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/TopCollegeTCF/DB_Application/main/.github/assets/banner.svg" alt="Цифровая Академия — База данных" width="100%"/>
+  <img src="https://github.com/Gabryelf/DB_Application/blob/main/.github/assets/banner.png" alt="Цифровая Академия — База данных" width="100%"/>
 </div>
 
 [![MySQL](https://img.shields.io/badge/MySQL-8%2B-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
@@ -39,7 +39,7 @@ database/scripts/entities/<table>/create_table.sql
 
 ### Шаг 4 — Issues и Projects
 - **[Issues (label: `sprint-1`)](../../issues?q=label%3Asprint-1)** — ваше задание с чекбоксами. Отмечайте выполненные пункты.
-- **[Projects: Kanban](../../projects/1)** — двигайте свою карточку: `Todo` → `In Progress` → `In Review` → `Done`.
+- **[Projects: Kanban](../../projects/1)** — двигайте свою карточку: `Todo` → `In Progress` → `In Review` → `Done`..
 
 ---
 
@@ -140,6 +140,5 @@ DB_Application/
 Вопросы → [Discussions](../../discussions) · Задания → [Issues](../../issues?q=label%3Asprint-1) · Доска → [Projects](https://github.com/orgs/TopCollegeTCF/projects/6)
 
 </div>
-
 ---
 

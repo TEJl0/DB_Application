@@ -1,0 +1,6 @@
+CREATE TABLE users (
+  id INT NOT NULL PRIMARY KEY AUTO INCREMENT,
+  username VARCHAR(50) NOT NULL,
+  user_email VARCHAR(50) NOT NULL,
+  user_class VARCHAR(50) NOT NULL
+);

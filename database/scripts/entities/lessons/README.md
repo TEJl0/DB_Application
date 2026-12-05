@@ -1,6 +1,6 @@
 # `lessons` — Занятия
 
-**Студент:** Дмух Тимофей ([@TEMTEMCTH](https://github.com/TEMTEMCTH))
+**Студент:** Лозинский Александр ([@Jl0PDUK](https://github.com/TEJl0))
 **Issue:** ищите в Issues по метке `sprint-1` · **Схема:** [Схема-сущностей](../../../../wiki/Схема-сущностей)
 
 ## Задача
